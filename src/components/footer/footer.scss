@@ -1,0 +1,68 @@
+@use '../../scss/main.scss' as *;
+@use '../../scss/button/button.scss' as *;
+@use '../../scss/theme/theme.scss' as *;
+@use '../../scss/typography/typography.scss' as *;
+
+.FooterBGcolor{
+    background-color: var(--theme-header-bgcolor);
+     padding: 0 30px;
+
+.footer-container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 37px 0 21px 0;
+    border-bottom: 1px solid #fff;
+    display: flex;
+
+
+    .footer-logo{
+        min-width: 216px;
+        margin-right: 35px;
+
+
+        img{
+            width: 150px;
+        }
+    }
+    .footer-Details{
+        display: flex;
+
+
+        .footer-paragraphs{
+            min-width: 191px;
+            min-height: 170px;
+            padding-bottom: 28px;
+            p{
+                max-width: 176.56px;
+                @include font4;
+
+            }
+            .footer-inner-p{
+                @include font5;
+                margin-top: 5px;
+            }
+             .footer-inner-paragraph{
+                    padding-top: 10px;
+                }
+
+                .footer-inner-paragraph1{
+                    padding-top: 3px;
+                }
+        }
+    }
+
+}
+.footer-advertice{
+    padding: 14px 0;
+
+    .footer-inner-advertice{
+
+        p{
+            text-align: end;
+            padding-top: 17px;
+            @include font6;
+        }
+    }
+}
+
+}

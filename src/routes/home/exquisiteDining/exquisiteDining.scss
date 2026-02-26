@@ -1,0 +1,69 @@
+@use '../../../scss/button/button.scss' as *;
+@use '../../../scss/main.scss' as *;
+@use '../../../scss/theme/theme.scss' as *;
+@use '../../../scss/typography/typography.scss' as *;
+
+.exquisitedining-container{
+    padding: 60px 0;
+    max-width: 1280px;
+    margin: 0 auto;
+
+
+   .exquisitedining-details{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+
+    h2{
+        @include hadding1;
+        text-align: center
+    }
+
+    span{
+        @include span;
+    }
+    .exquisitedining-paragraph{
+        max-width: 675px;
+        margin-bottom: 20px;
+        text-align: center;
+        
+        
+        p{
+        color: var(--theme-color);
+        font-weight: 300;
+        font-size: 15px;
+        line-height: 25px;
+        }
+    }
+    .exquisitedining-btn{
+        button{
+            @include explorebtn;
+        }
+    }
+
+  }
+  .exquisitedinimg-photo{
+    padding: 30px;
+    
+    .exquisitedinimg-flexcard{
+
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    
+
+    .exquisitedinimg-photo1{
+        max-width: 700px;
+
+        img{
+            width: 100%;
+        }
+
+    }
+    }
+
+  }
+   
+}

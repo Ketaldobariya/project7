@@ -1,0 +1,89 @@
+@use '../../../scss/typography/typography.scss' as *;
+@use '../../../scss/main.scss' as *;
+@use '../../../scss//theme/theme.scss' as *;
+@use '../../../scss/button/button.scss' as *;
+
+
+.resorts-container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 60px 0;
+
+    .resorts-inner-container{
+        padding: 0 30px;
+        .resort-heading{
+            h2{
+            @include hadding1;
+            text-align: center;
+            }
+            span{
+            @include span;
+            }
+            .resotr-hedding-details{
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 600px;
+            text-align: center;
+            @include font3;
+            }
+            
+
+        }
+        .Resort-Card{
+            margin-top: 50px;
+            display: flex;
+            justify-content: space-between;
+
+            .resortcard1{
+                box-sizing: border-box;
+                max-width: 550px;
+                max-height: 548px;
+                 margin: 0 10px;
+               .resordcard-padding{
+
+               
+
+                .resortcardimg{
+                    min-width: 550px;
+
+                    img{
+                        width: 100%;
+                    }
+                }
+                .resortcard-details-main{
+                    padding: 10px 50px 0 0;
+                    box-sizing: border-box;
+                    width: 550px;
+
+                .resortcard-details{
+                    min-width: 500px;
+
+                    .resortcard-hedding{
+                        max-width: 174px;
+
+                        h4{
+                            margin: 5px 0 10px 0;
+                           @include font2;
+
+                        }
+                    }
+                    .resortcard-paragraph{
+                        margin-bottom: 10px;
+                        p{
+                            @include font3;
+                        }
+                    }
+                    .resortcard-Button{
+                        
+                        button{
+                        @include explorebtn;  
+                        }
+                    }
+                    
+                }
+                }
+            }
+            }
+        }
+    }
+}

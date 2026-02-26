@@ -1,0 +1,61 @@
+@use '../../../scss/main.scss' as *;
+@use '../../../scss/button/button.scss' as *;
+@use '../../../scss/theme/theme.scss' as *;
+@use '../../../scss/typography/typography.scss' as *;
+
+.waterpark-container{
+    max-width: 1280px;
+    margin: 0 auto;
+
+
+    .watercard-padding{
+        padding: 60px 120px;
+
+
+        .waterpark-details{
+            display: flex;
+            gap: 40px;
+        
+
+
+            .waterparkcard-detail{
+            border-top: 1px solid #0057b7;
+            border-bottom: 1px solid #0057b7;
+            padding: 30px;
+
+            h2{
+                 max-width: 247px;
+                text-align: center;
+                @include hadding1;
+            }
+            span{
+                @include span;
+            }
+            .waterparkcard-paragraph{
+                max-width: 247px;
+                margin-bottom: 20px;
+                text-align: center;
+                color: var(--theme-color);
+                font-weight: 300;
+                padding: 0 10px;
+            }
+            .waterpark-btn{
+                display: flex;
+                justify-content: center;
+                button{
+                    @include explorebtn;
+                }
+            }
+            }
+            .woterpark-image{
+                max-width: 675px;
+                max-height: 512px;
+                img{
+                    width: 100%;
+                    height: 100%;
+                    
+                }
+            }
+        }
+    }
+}

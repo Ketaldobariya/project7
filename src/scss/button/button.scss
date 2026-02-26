@@ -1,0 +1,10 @@
+@mixin explorebtn {
+    min-width: 190px;
+    background-color: var(--theme-header-bgcolor);
+    color: #fff;
+    padding: 15px 10px;
+    margin: 7px 10px 0 0 ;
+    border: none;
+    text-transform: uppercase;
+    font-family: "Inter", sans-serif;
+}

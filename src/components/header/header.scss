@@ -1,0 +1,64 @@
+@use '../../scss/main.scss' as *;
+@use '../../scss//theme/theme.scss' as *;
+@use '../../scss/typography/typography.scss' as *;
+
+
+.bgcolor{
+    background-color: var(--theme-header-bgcolor);
+}
+.Header{
+    max-width: 1280px;
+    margin: 0 auto;
+    height: 100%;
+    font-family: "Inter", sans-serif;
+    
+
+    .top-header{
+        max-width: 1256px;
+        display: flex; 
+        padding: 13px 30px;      
+        height: auto;
+        
+
+        .enbutton{
+            display: flex;
+            align-items: center;
+           
+
+            button{
+                @include font1;
+            }
+        }
+        .Logo-container{
+            width: 100%;
+            display: flex;
+            align-items: center;
+           
+            .atlasLogo{
+                 width: 97%;
+                 text-align: center;
+                 
+                 img{
+                    width: 142px;
+                 }
+
+            }
+        }
+    }
+    .border-bottom{
+        border-bottom: 1px solid rgb(172, 170, 170);
+    }
+    .bottom-header{
+        display: flex;
+        justify-content: center;
+        .bottom-header-details{
+            display: flex;
+            justify-content: space-between;
+            p{
+            padding: 11px 27px;
+            @include Paragraphfont1;
+            }
+        }
+    }
+
+}

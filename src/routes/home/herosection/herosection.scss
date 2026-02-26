@@ -1,0 +1,32 @@
+@use '../../../scss/theme/theme.scss' as *;
+@use '../../../scss/typography/typography.scss' as *;
+@use '../../../scss/main.scss' as *;
+
+
+.image{
+    background-image: url(../../../assets/images/AtlantisThePalmFrontal.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 130vh;
+    display: flex;
+    align-items: center;
+    .img-main-hedding{
+       margin-top: 90px;
+    .image-heading{
+         
+        max-width: 632.33px;
+        color:#fff;
+        margin-bottom: 15px;
+        padding:83.198px;
+
+        h1{
+            @include hadding2;
+        }
+
+    }
+    }
+    .space{
+        height: 30px;
+    }
+
+}
